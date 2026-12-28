@@ -1,4 +1,4 @@
-# LLM Architecture Basics
+# LLM Architecture and Inference Assignment
 
 A notebook that works through the core steps of a large language model using small examples: tokenization, next-token prediction, sampling and causal self-attention. Everything after tokenization is written in plain NumPy.
 
@@ -41,8 +41,8 @@ Notebook: [`Koteswara rao_LLM_Assignment.ipynb`](Koteswara%20rao_LLM_Assignment.
 ## Setup
 
 ```bash
-git clone https://github.com/nani42346/LLM-Architecture-Basics.git
-cd LLM-Architecture-Basics
+git clone https://github.com/nani42346/LLM-Architecture-Inference-Assignment.git
+cd LLM-Architecture-Inference-Assignment
 pip install -r requirements.txt
 jupyter notebook
 ```
